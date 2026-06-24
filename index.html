@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive MUET Reading practice papers with instant answer checking."
+    />
+    <title>MUET Reading Practice Vault</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" id="homeButton" type="button" aria-label="Back to papers">
+          <span class="brand-mark">M</span>
+          <span>
+            <strong>MUET Reading</strong>
+            <small>Practice Vault</small>
+          </span>
+        </button>
+        <div class="topbar-actions">
+          <button class="ghost-button" id="themeButton" type="button">Dark mode</button>
+        </div>
+      </header>
+
+      <main id="app" tabindex="-1"></main>
+    </div>
+
+    <script src="data/papers.js"></script>
+    <script src="data/answers.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
